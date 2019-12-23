@@ -134,9 +134,13 @@ drwxr-xr-x   5 satoshiii  staff      160 12 24 03:43 pkgconfig/
 ```
 
 ### シンボリックリンクを貼る  
-```ln -s /usr/local/opt/openssl@1.1/lib/libssl.1.1.dylib /usr/local/opt/mysql@5.7/lib/libssl.dylib```
+```
+ln -s /usr/local/opt/openssl@1.1/lib/libssl.1.1.dylib /usr/local/opt/mysql@5.7/lib/libssl.dylib
+```
   
-```ln -s /usr/local/opt/openssl@1.1/lib/libcrypto.1.1.dylib /usr/local/opt/mysql@5.7/lib/libcrypto.dylib```
+```
+ln -s /usr/local/opt/openssl@1.1/lib/libcrypto.1.1.dylib /usr/local/opt/mysql@5.7/lib/libcrypto.dylib
+```
   
 これで `/usr/local/opt/mysql@5.7/lib/`　以下を見に行った時に  
   
