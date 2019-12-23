@@ -1,4 +1,4 @@
-Updateした時の備忘録
+Bundle Updateした時の備忘録
 ### 環境
 - MacOS 10.14.6(Mojave)  
 - Ruby 2.6.5
