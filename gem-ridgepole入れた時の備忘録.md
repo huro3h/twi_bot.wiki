@@ -28,7 +28,7 @@
  `bundle exec ridgepole --config ./config/database.yml --file ./Schemafile --apply --dry-run`
   - ファイルのパスも間違えてた
   - 実行コマンド間違えても、出てくるエラーが一見別の箇所のエラーのように見えるので  
-  わからんくなったら公式見て解決した  
+  わからんくなったら [公式](https://github.com/winebarrel/ridgepole) 見て解決した  
   - qiitaの記事は手っ取り早いが、ファイル置き場(ファイルパス)だのテーブル情報を  
   別ファイルに分けるだの、独自設定しているコマンドが出てくるのでその辺とか確認してから実行
 ### 備考  
