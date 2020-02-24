@@ -17,8 +17,12 @@
   - `database.yml` に書いてた `<%= ENV['DB_NAME'] >` が読めない!  
   - ↑ 実行時にridgepoleがRailsをloadしてない  
   - 回避策 `YAML.load` で読み込んでるけどここなんとかしたい...:cry:  
-  ```<%= YAML.load(`rails credentials:show`)['development']['db_name'] %>```
-
+  ```<%= YAML.load(`rails credentials:show`)['development']['db_name'] %>```  
+  
+- Schemafile書き換えて、マイグレーション(dryrun)実行しようとした際にエラー出た  
+`bundle exec ridgepole -c db/Schemafile --apply --dry-run`  
+=> [ERROR] (<unknown>): mapping values are not allowed in this context at line 1 column 47  
+  - わからん。オプションの渡し方変わったのか何かのエラーと格闘中
 ### 備考  
 #### ↑したときのコマンド一覧
 - credentials.yml.enc開く  
