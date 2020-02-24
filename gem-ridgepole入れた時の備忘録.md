@@ -32,4 +32,7 @@
 `(bundle exec) rails credentials:edit`
 
 - 既存のDBスキーマ情報をridgepole管理の `Schemafile` にエクスポート  
-`bundle exec ridgepole -c config/database.yml -E development --export --output db/Schemafile`
+`bundle exec ridgepole -c config/database.yml -E development --export --output db/Schemafile`  
+
+ridgepoleの紹介 - Qiita  
+https://qiita.com/valley/items/d10570aeb028fc603b86  
