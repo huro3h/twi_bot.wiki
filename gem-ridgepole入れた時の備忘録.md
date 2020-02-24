@@ -21,5 +21,8 @@
 
 ### 備考  
 #### ↑したときのコマンド一覧
-`credentials.yml.enc` 開く  
-(bundle exec) rails 
+- credentials.yml.enc開く  
+`(bundle exec) rails credentials:edit`
+
+- 既存のDBスキーマ情報をridgepole管理の `Schemafile` にエクスポート  
+`bundle exec ridgepole -c config/database.yml -E development --export --output db/Schemafile`
