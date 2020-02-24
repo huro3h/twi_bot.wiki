@@ -24,8 +24,7 @@
 => [ERROR] (<unknown>): mapping values are not allowed in this context at line 1 column 47  
 ~わからん。オプションの渡し方変わったのか何かのエラーと格闘中~  
 - 実行コマンド間違えてただけだった  
- `(bundle exec) ridgepole --config **DB情報定義ファイル名** --file **スキーマ定義ファイル** --apply (--dry-run)`  
-    
+ `(bundle exec) ridgepole --config **DB情報定義ファイル** --file **スキーマ定義ファイル** --apply (--dry-run)`  
  `bundle exec ridgepole --config ./config/database.yml --file ./Schemafile --apply --dry-run`
 ### 備考  
 #### ↑したときのコマンド一覧
