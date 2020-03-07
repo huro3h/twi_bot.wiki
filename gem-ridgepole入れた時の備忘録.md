@@ -25,7 +25,7 @@
 ~わからん。オプションの渡し方変わったのか何かのエラーと格闘中~  
 - 実行コマンド間違えてただけだった  
  `(bundle exec) ridgepole --config **DB情報定義ファイル** --file **スキーマ定義ファイル** --apply (--dry-run)`  
- `bundle exec ridgepole --config ./config/database.yml --file ./Schemafile --apply --dry-run`
+ `bundle exec ridgepole --config ./config/database.yml --file ./db/Schemafile --apply --dry-run`
   - ファイルのパスも間違えてた
   - 実行コマンド間違えても、出てくるエラーが一見別の箇所のエラーのように見えるので  
   わからんくなったら [公式](https://github.com/winebarrel/ridgepole) 見て解決した  
